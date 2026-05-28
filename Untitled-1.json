@@ -1,0 +1,893 @@
+{
+  "title": "Smart farm",
+  "image": null,
+  "mobileHide": false,
+  "mobileOrder": null,
+  "configuration": {
+    "widgets": {
+      "7fc57d8d-69e4-6c70-2b80-9279f26ea46d": {
+        "typeFullFqn": "system.charts.basic_timeseries",
+        "type": "timeseries",
+        "sizeX": 8,
+        "sizeY": 5,
+        "config": {
+          "datasources": [
+            {
+              "type": "device",
+              "name": "",
+              "deviceId": "55db5da0-5407-11f1-aa03-0f0d95b4aecc",
+              "dataKeys": [
+                {
+                  "name": "Nitrogen",
+                  "type": "timeseries",
+                  "label": "Nitrogen",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.031361488027469187,
+                  "units": "%",
+                  "decimals": 0
+                },
+                {
+                  "name": "Phosphorus",
+                  "type": "timeseries",
+                  "label": "Phosphorus",
+                  "color": "#4caf50",
+                  "settings": {},
+                  "_hash": 0.9454081145295097,
+                  "units": "%",
+                  "decimals": 0
+                },
+                {
+                  "name": "Potassium",
+                  "type": "timeseries",
+                  "label": "Potassium",
+                  "color": "#f44336",
+                  "settings": {},
+                  "_hash": 0.9170397598107435,
+                  "units": "%",
+                  "decimals": 0
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": ["ACTIVE"]
+              },
+              "latestDataKeys": []
+            }
+          ],
+          "timewindow": {
+            "hideInterval": false,
+            "hideLastInterval": false,
+            "hideQuickInterval": false,
+            "hideAggregation": false,
+            "hideAggInterval": false,
+            "hideTimezone": false,
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 0,
+              "timewindowMs": 43200000,
+              "quickInterval": "CURRENT_DAY",
+              "interval": 120000
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": true,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "8px",
+          "settings": {
+            "stack": false,
+            "fontSize": 10,
+            "fontColor": "#545454",
+            "showTooltip": true,
+            "tooltipIndividual": false,
+            "tooltipCumulative": false,
+            "hideZeros": false,
+            "grid": {
+              "verticalLines": true,
+              "horizontalLines": true,
+              "outlineWidth": 1,
+              "color": "#545454",
+              "backgroundColor": null,
+              "tickColor": "#DDDDDD"
+            },
+            "xaxis": {
+              "title": null,
+              "showLabels": true,
+              "color": "#545454"
+            },
+            "yaxis": {
+              "min": null,
+              "max": null,
+              "title": null,
+              "showLabels": true,
+              "color": "#545454",
+              "tickSize": null,
+              "tickDecimals": 0,
+              "ticksFormatter": ""
+            },
+            "shadowSize": 4,
+            "smoothLines": false,
+            "comparisonEnabled": false,
+            "xaxisSecond": {
+              "axisPosition": "top",
+              "title": null,
+              "showLabels": true
+            },
+            "showLegend": true,
+            "legendConfig": {
+              "direction": "column",
+              "position": "bottom",
+              "sortDataKeys": false,
+              "showMin": false,
+              "showMax": false,
+              "showAvg": true,
+              "showTotal": false,
+              "showLatest": false
+            },
+            "customLegendEnabled": false
+          },
+          "title": "แร่ธาตุในดิน",
+          "dropShadow": true,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400
+          },
+          "configMode": "basic",
+          "actions": {},
+          "showTitleIcon": false,
+          "titleIcon": "thermostat",
+          "iconColor": "#1F6BDD",
+          "useDashboardTimewindow": false,
+          "displayTimewindow": true,
+          "titleFont": null,
+          "titleColor": null,
+          "enableDataExport": true
+        },
+        "row": 0,
+        "col": 0,
+        "id": "7fc57d8d-69e4-6c70-2b80-9279f26ea46d"
+      },
+      "b186c138-4e63-2a64-e109-6463d8da81b1": {
+        "typeFullFqn": "system.charts.basic_timeseries",
+        "type": "timeseries",
+        "sizeX": 8,
+        "sizeY": 5,
+        "config": {
+          "datasources": [
+            {
+              "type": "device",
+              "name": "",
+              "deviceId": "b140d4b0-9d17-11f0-9053-c5e44bda92d4",
+              "dataKeys": [
+                {
+                  "name": "SoilMoisture",
+                  "type": "timeseries",
+                  "label": "SoilMoisturet",
+                  "color": "#4caf50",
+                  "settings": {},
+                  "_hash": 0.5721709301486225,
+                  "units": "%",
+                  "decimals": null
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": ["ACTIVE"]
+              },
+              "latestDataKeys": []
+            }
+          ],
+          "timewindow": {
+            "hideInterval": false,
+            "hideLastInterval": false,
+            "hideQuickInterval": false,
+            "hideAggregation": false,
+            "hideAggInterval": false,
+            "hideTimezone": false,
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 0,
+              "timewindowMs": 900000,
+              "quickInterval": "CURRENT_DAY",
+              "interval": 120000
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": true,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "8px",
+          "settings": {
+            "stack": false,
+            "fontSize": 10,
+            "fontColor": "#545454",
+            "showTooltip": true,
+            "tooltipIndividual": false,
+            "tooltipCumulative": false,
+            "hideZeros": false,
+            "grid": {
+              "verticalLines": true,
+              "horizontalLines": true,
+              "outlineWidth": 1,
+              "color": "#545454",
+              "backgroundColor": null,
+              "tickColor": "#DDDDDD"
+            },
+            "xaxis": {
+              "title": null,
+              "showLabels": true,
+              "color": "#545454"
+            },
+            "yaxis": {
+              "min": null,
+              "max": null,
+              "title": null,
+              "showLabels": true,
+              "color": "#545454",
+              "tickSize": null,
+              "tickDecimals": 0,
+              "ticksFormatter": ""
+            },
+            "shadowSize": 4,
+            "smoothLines": false,
+            "comparisonEnabled": false,
+            "xaxisSecond": {
+              "axisPosition": "top",
+              "title": null,
+              "showLabels": true
+            },
+            "showLegend": true,
+            "legendConfig": {
+              "direction": "column",
+              "position": "bottom",
+              "sortDataKeys": false,
+              "showMin": false,
+              "showMax": false,
+              "showAvg": true,
+              "showTotal": false,
+              "showLatest": false
+            },
+            "customLegendEnabled": false
+          },
+          "title": "ความชื้นในดิน",
+          "dropShadow": true,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400
+          },
+          "configMode": "basic",
+          "actions": {},
+          "showTitleIcon": false,
+          "titleIcon": "thermostat",
+          "iconColor": "#1F6BDD",
+          "useDashboardTimewindow": false,
+          "displayTimewindow": true,
+          "titleFont": null,
+          "titleColor": null,
+          "enableDataExport": true
+        },
+        "row": 0,
+        "col": 0,
+        "id": "b186c138-4e63-2a64-e109-6463d8da81b1"
+      },
+      "96036c54-5c3c-9acb-48d2-bb64ed623d58": {
+        "typeFullFqn": "system.control_widgets.switch_control",
+        "type": "rpc",
+        "sizeX": 4,
+        "sizeY": 2.5,
+        "config": {
+          "targetDeviceAliases": [],
+          "showTitle": false,
+          "backgroundColor": "#e6e7e8",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "initialValue": true,
+            "retrieveValueMethod": "none",
+            "valueKey": "value",
+            "getValueMethod": "getValue",
+            "parseValueFunction": "return data ? true : false;",
+            "setValueMethod": "USER_CONTROL_01",
+            "convertValueFunction": "let on1 = \"on3\";\r\nlet off1 = \"off3\";\r\nreturn value ? on1 : off1",
+            "requestTimeout": 500,
+            "requestPersistent": false,
+            "persistentPollingInterval": 5000,
+            "title": "Switch control",
+            "showOnOffLabels": true
+          },
+          "title": "Switch Control",
+          "dropShadow": true,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false,
+          "actions": {},
+          "decimals": 2,
+          "datasources": [],
+          "targetDeviceAliasIds": ["6a3529c5-d059-849a-ba61-8831296b8fe5"]
+        },
+        "row": 0,
+        "col": 0,
+        "id": "96036c54-5c3c-9acb-48d2-bb64ed623d58"
+      },
+      "baf45d1d-2430-866d-f243-5c9b7d29bab9": {
+        "typeFullFqn": "system.control_widgets.switch_control",
+        "type": "rpc",
+        "sizeX": 4,
+        "sizeY": 2.5,
+        "config": {
+          "targetDeviceAliases": [],
+          "showTitle": false,
+          "backgroundColor": "#e6e7e8",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "initialValue": true,
+            "retrieveValueMethod": "none",
+            "setValueMethod": "USER_CONTROL_01",
+            "convertValueFunction": "let on1 = \"on4\";\r\nlet off1 = \"off4\";\r\nreturn value ? on1 : off1",
+            "requestTimeout": 500,
+            "requestPersistent": false,
+            "title": "Switch control",
+            "showOnOffLabels": true
+          },
+          "title": "Switch Control",
+          "dropShadow": true,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false,
+          "actions": {},
+          "decimals": 2,
+          "datasources": [],
+          "targetDeviceAliasIds": ["6a3529c5-d059-849a-ba61-8831296b8fe5"]
+        },
+        "row": 0,
+        "col": 0,
+        "id": "baf45d1d-2430-866d-f243-5c9b7d29bab9"
+      },
+      "af4d5598-203f-63c7-2371-60d73926312a": {
+        "typeFullFqn": "system.charts.basic_timeseries",
+        "type": "timeseries",
+        "sizeX": 16,
+        "sizeY": 10,
+        "row": 0,
+        "col": 2,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "6a3529c5-d059-849a-ba61-8831296b8fe5",
+              "dataKeys": [
+                {
+                  "name": "Humidity",
+                  "label": "Humidity",
+                  "type": "timeseries",
+                  "color": "#2196f3",
+                  "settings": {
+                    "hideDataByDefault": false,
+                    "disableDataHiding": false,
+                    "removeFromLegend": false,
+                    "excludeFromStacking": false,
+                    "showLines": true,
+                    "lineWidth": 1,
+                    "fillLines": false,
+                    "showPoints": false,
+                    "tooltipValueFormatter": "",
+                    "showSeparateAxis": false,
+                    "axisTitle": "",
+                    "axisMin": 30,
+                    "axisMax": 100,
+                    "axisPosition": "left",
+                    "axisTickSize": null,
+                    "axisTickDecimals": null,
+                    "axisTicksFormatter": "",
+                    "comparisonSettings": {
+                      "showValuesForComparison": true,
+                      "comparisonValuesLabel": "",
+                      "color": ""
+                    },
+                    "thresholds": []
+                  },
+                  "_hash": 0.78073522294931,
+                  "units": "%",
+                  "aggregationType": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": null,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "Light",
+                  "label": "Light",
+                  "type": "timeseries",
+                  "color": "#4caf50",
+                  "settings": {
+                    "hideDataByDefault": false,
+                    "disableDataHiding": false,
+                    "removeFromLegend": false,
+                    "excludeFromStacking": false,
+                    "showLines": true,
+                    "lineWidth": 1,
+                    "fillLines": false,
+                    "showPoints": false,
+                    "tooltipValueFormatter": "",
+                    "showSeparateAxis": false,
+                    "axisTitle": "",
+                    "axisMin": 50,
+                    "axisMax": 500,
+                    "axisPosition": "left",
+                    "axisTickSize": null,
+                    "axisTickDecimals": null,
+                    "axisTicksFormatter": "",
+                    "comparisonSettings": {
+                      "showValuesForComparison": true,
+                      "comparisonValuesLabel": "",
+                      "color": ""
+                    },
+                    "thresholds": []
+                  },
+                  "_hash": 0.026597189354210404,
+                  "units": "lx",
+                  "aggregationType": null,
+                  "funcBody": null,
+                  "usePostProcessing": null,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "Temperature",
+                  "label": "Temperature",
+                  "type": "timeseries",
+                  "color": "#f44336",
+                  "settings": {
+                    "hideDataByDefault": false,
+                    "disableDataHiding": false,
+                    "removeFromLegend": false,
+                    "excludeFromStacking": false,
+                    "showLines": true,
+                    "lineWidth": 1,
+                    "fillLines": false,
+                    "showPoints": false,
+                    "tooltipValueFormatter": "",
+                    "showSeparateAxis": false,
+                    "axisTitle": "",
+                    "axisMin": 10,
+                    "axisMax": 50,
+                    "axisPosition": "left",
+                    "axisTickSize": null,
+                    "axisTickDecimals": null,
+                    "axisTicksFormatter": "",
+                    "comparisonSettings": {
+                      "showValuesForComparison": true,
+                      "comparisonValuesLabel": "",
+                      "color": ""
+                    },
+                    "thresholds": []
+                  },
+                  "_hash": 0.0778363733482238,
+                  "units": "°C",
+                  "aggregationType": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": null,
+                  "postFuncBody": null
+                }
+              ]
+            }
+          ],
+          "timewindow": {
+            "hideInterval": false,
+            "hideLastInterval": false,
+            "hideQuickInterval": false,
+            "hideAggregation": false,
+            "hideAggInterval": false,
+            "hideTimezone": false,
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 0,
+              "timewindowMs": 43200000,
+              "quickInterval": "CURRENT_DAY",
+              "interval": 300000
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": true,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "8px",
+          "settings": {
+            "stack": false,
+            "fontSize": 10,
+            "fontColor": "#545454",
+            "showTooltip": true,
+            "tooltipIndividual": false,
+            "tooltipCumulative": false,
+            "hideZeros": false,
+            "grid": {
+              "verticalLines": true,
+              "horizontalLines": true,
+              "outlineWidth": 1,
+              "color": "#545454",
+              "backgroundColor": null,
+              "tickColor": "#DDDDDD"
+            },
+            "xaxis": {
+              "title": null,
+              "showLabels": true,
+              "color": "#545454"
+            },
+            "yaxis": {
+              "min": null,
+              "max": null,
+              "title": null,
+              "showLabels": true,
+              "color": "#545454",
+              "tickSize": null,
+              "tickDecimals": 0,
+              "ticksFormatter": ""
+            },
+            "shadowSize": 4,
+            "smoothLines": false,
+            "comparisonEnabled": false,
+            "xaxisSecond": {
+              "axisPosition": "top",
+              "title": null,
+              "showLabels": true
+            },
+            "showLegend": true,
+            "legendConfig": {
+              "direction": "column",
+              "position": "bottom",
+              "sortDataKeys": false,
+              "showMin": false,
+              "showMax": false,
+              "showAvg": true,
+              "showTotal": false,
+              "showLatest": false
+            },
+            "customLegendEnabled": false
+          },
+          "title": "สภาพแวดล้อม",
+          "dropShadow": true,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400
+          },
+          "mobileHeight": null,
+          "configMode": "basic",
+          "actions": {},
+          "showTitleIcon": false,
+          "titleIcon": "thermostat",
+          "iconColor": "#1F6BDD",
+          "useDashboardTimewindow": false,
+          "displayTimewindow": true,
+          "titleFont": null,
+          "titleColor": null,
+          "enableDataExport": true
+        },
+        "id": "af4d5598-203f-63c7-2371-60d73926312a"
+      },
+      "knob_soil_min": {
+        "typeFullFqn": "system.control_widgets.knob_control",
+        "type": "rpc",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": true,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "8px",
+          "settings": {
+            "minValue": 0,
+            "maxValue": 100,
+            "stepSize": 1,
+            "initialValue": 60,
+            "units": "%",
+            "getValueMethod": "getSoilMin",
+            "setValueMethod": "setSoilMin",
+            "convertValueFunction": "return value;",
+            "parseValueFunction": "return msg;",
+            "requestTimeout": 500,
+            "requestPersistent": false,
+            "showMinMax": true,
+            "showValue": true,
+            "retrieveValueMethod": "rpc"
+          },
+          "title": "🌱 SOIL_MIN",
+          "dropShadow": true,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "14px",
+            "fontWeight": 500
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false,
+          "actions": {},
+          "decimals": 0,
+          "datasources": [],
+          "targetDeviceAliasIds": ["6a3529c5-d059-849a-ba61-8831296b8fe5"]
+        },
+        "id": "knob_soil_min"
+      },
+      "knob_soil_max": {
+        "typeFullFqn": "system.control_widgets.knob_control",
+        "type": "rpc",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": true,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "8px",
+          "settings": {
+            "minValue": 0,
+            "maxValue": 100,
+            "stepSize": 1,
+            "initialValue": 75,
+            "units": "%",
+            "getValueMethod": "getSoilMax",
+            "setValueMethod": "setSoilMax",
+            "convertValueFunction": "return value;",
+            "parseValueFunction": "return msg;",
+            "requestTimeout": 500,
+            "requestPersistent": false,
+            "showMinMax": true,
+            "showValue": true,
+            "retrieveValueMethod": "rpc"
+          },
+          "title": "💧 SOIL_MAX",
+          "dropShadow": true,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "14px",
+            "fontWeight": 500
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false,
+          "actions": {},
+          "decimals": 0,
+          "datasources": [],
+          "targetDeviceAliasIds": ["6a3529c5-d059-849a-ba61-8831296b8fe5"]
+        },
+        "id": "knob_soil_max"
+      },
+      "knob_light_min": {
+        "typeFullFqn": "system.control_widgets.knob_control",
+        "type": "rpc",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": true,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "8px",
+          "settings": {
+            "minValue": 0,
+            "maxValue": 10000,
+            "stepSize": 100,
+            "initialValue": 3000,
+            "units": "lx",
+            "getValueMethod": "getLightMin",
+            "setValueMethod": "setLightMin",
+            "convertValueFunction": "return value;",
+            "parseValueFunction": "return msg;",
+            "requestTimeout": 500,
+            "requestPersistent": false,
+            "showMinMax": true,
+            "showValue": true,
+            "retrieveValueMethod": "rpc"
+          },
+          "title": "☀️ LIGHT_MIN",
+          "dropShadow": true,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "14px",
+            "fontWeight": 500
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false,
+          "actions": {},
+          "decimals": 0,
+          "datasources": [],
+          "targetDeviceAliasIds": ["6a3529c5-d059-849a-ba61-8831296b8fe5"]
+        },
+        "id": "knob_light_min"
+      },
+      "knob_light_max": {
+        "typeFullFqn": "system.control_widgets.knob_control",
+        "type": "rpc",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": true,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "8px",
+          "settings": {
+            "minValue": 0,
+            "maxValue": 10000,
+            "stepSize": 100,
+            "initialValue": 6000,
+            "units": "lx",
+            "getValueMethod": "getLightMax",
+            "setValueMethod": "setLightMax",
+            "convertValueFunction": "return value;",
+            "parseValueFunction": "return msg;",
+            "requestTimeout": 500,
+            "requestPersistent": false,
+            "showMinMax": true,
+            "showValue": true,
+            "retrieveValueMethod": "rpc"
+          },
+          "title": "🌙 LIGHT_MAX",
+          "dropShadow": true,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "14px",
+            "fontWeight": 500
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false,
+          "actions": {},
+          "decimals": 0,
+          "datasources": [],
+          "targetDeviceAliasIds": ["6a3529c5-d059-849a-ba61-8831296b8fe5"]
+        },
+        "id": "knob_light_max"
+      }
+    },
+    "states": {
+      "default": {
+        "name": "Smart farm",
+        "root": true,
+        "layouts": {
+          "main": {
+            "widgets": {
+              "7fc57d8d-69e4-6c70-2b80-9279f26ea46d": {
+                "sizeX": 8,
+                "sizeY": 6,
+                "row": 0,
+                "col": 10
+              },
+              "b186c138-4e63-2a64-e109-6463d8da81b1": {
+                "sizeX": 8,
+                "sizeY": 6,
+                "row": 0,
+                "col": 18
+              },
+              "96036c54-5c3c-9acb-48d2-bb64ed623d58": {
+                "sizeX": 3,
+                "sizeY": 2,
+                "row": 7,
+                "col": 10
+              },
+              "baf45d1d-2430-866d-f243-5c9b7d29bab9": {
+                "sizeX": 3,
+                "sizeY": 2,
+                "row": 7,
+                "col": 13
+              },
+              "af4d5598-203f-63c7-2371-60d73926312a": {
+                "sizeX": 10,
+                "sizeY": 6,
+                "mobileHeight": null,
+                "row": 0,
+                "col": 0
+              },
+              "knob_soil_min": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 6,
+                "col": 0
+              },
+              "knob_soil_max": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 6,
+                "col": 3
+              },
+              "knob_light_min": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 6,
+                "col": 6
+              },
+              "knob_light_max": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 6,
+                "col": 9
+              }
+            },
+            "gridSettings": {
+              "backgroundColor": "#eeeeee",
+              "columns": 24,
+              "margin": 10,
+              "outerMargin": true,
+              "backgroundSizeMode": "100%"
+            }
+          }
+        }
+      }
+    },
+    "entityAliases": {
+      "6a3529c5-d059-849a-ba61-8831296b8fe5": {
+        "id": "6a3529c5-d059-849a-ba61-8831296b8fe5",
+        "alias": "Smart Farm",
+        "filter": {
+          "type": "singleEntity",
+          "singleEntity": {
+            "entityType": "DEVICE",
+            "id": "b140d4b0-9d17-11f0-9053-c5e44bda92d4"
+          },
+          "resolveMultiple": false
+        }
+      }
+    },
+    "filters": {},
+    "timewindow": {
+      "displayValue": "",
+      "hideInterval": false,
+      "hideLastInterval": false,
+      "hideQuickInterval": false,
+      "hideAggregation": false,
+      "hideAggInterval": false,
+      "hideTimezone": false,
+      "selectedTab": 0,
+      "realtime": {
+        "realtimeType": 0,
+        "interval": 1000,
+        "timewindowMs": 60000,
+        "quickInterval": "CURRENT_DAY"
+      },
+      "history": {
+        "historyType": 0,
+        "interval": 1000,
+        "timewindowMs": 60000,
+        "fixedTimewindow": {
+          "startTimeMs": 1759112273492,
+          "endTimeMs": 1759198673492
+        },
+        "quickInterval": "CURRENT_DAY"
+      },
+      "aggregation": {
+        "type": "AVG",
+        "limit": 25000
+      }
+    },
+    "settings": {
+      "stateControllerId": "entity",
+      "showTitle": false,
+      "showDashboardsSelect": true,
+      "showEntitiesSelect": true,
+      "showDashboardTimewindow": true,
+      "showDashboardExport": true,
+      "toolbarAlwaysOpen": true
+    }
+  },
+  "externalId": null,
+  "name": "Smart farm"
+}
